@@ -1,0 +1,59 @@
+.btn-dark
+{
+    color: #fff;
+    background-color: #444444;
+    border-color: #444444;
+}
+
+.btn-dark:focus,
+.btn-dark.focus
+{
+    color: #fff;
+    background-color: #000000;
+    border-color: #000000;
+}
+
+.btn-dark:hover
+{
+    color: #fff;
+    background-color: #000000;
+    border-color: #000000;
+}
+
+.btn-dark:active,
+.btn-dark.active
+{
+    color: #fff;
+    background-color: #000000;
+    background-image: none;
+    border-color: #000000;
+}
+
+.btn-dark:active:hover,
+.btn-dark.active:hover,
+.btn-dark:active:focus,
+.btn-dark.active:focus,
+.btn-dark:active.focus,
+.btn-dark.active.focus
+{
+    color: #fff;
+    background-color: #000000;
+    border-color: #000000;
+}
+
+.btn-dark.disabled:hover,
+.btn-dark[disabled]:hover,
+.btn-dark.disabled:focus,
+.btn-dark[disabled]:focus,
+.btn-dark.disabled.focus,
+.btn-dark[disabled].focus,
+{
+    background-color: #444444;
+    border-color: #444444;
+}
+
+.btn-dark .badge
+{
+    color: #444444;
+    background-color: #fff;
+}

@@ -1,0 +1,59 @@
+.btn-light
+{
+    color: #333;
+    background-color: #fff;
+    border-color: #ccc;
+}
+
+.btn-light:focus,
+.btn-light.focus
+{
+    color: #333;
+    background-color: #e6e6e6;
+    border-color: #8c8c8c;
+}
+
+.btn-light:hover
+{
+    color: #333;
+    background-color: #e6e6e6;
+    border-color: #adadad;
+}
+
+.btn-light:active,
+.btn-light.active,
+{
+    color: #333;
+    background-color: #e6e6e6;
+    background-image: none;
+    border-color: #adadad;
+}
+
+.btn-light:active:hover,
+.btn-light.active:hover,
+.btn-light:active:focus,
+.btn-light.active:focus,
+.btn-light:active.focus,
+.btn-light.active.focus,
+{
+    color: #333;
+    background-color: #d4d4d4;
+    border-color: #8c8c8c;
+}
+
+.btn-light.disabled:hover,
+.btn-light[disabled]:hover,
+.btn-light.disabled:focus,
+.btn-light[disabled]:focus,
+.btn-light.disabled.focus,
+.btn-light[disabled].focus,
+{
+    background-color: #fff;
+    border-color: #ccc;
+}
+
+.btn-light .badge
+{
+    color: #fff;
+    background-color: #333;
+}
